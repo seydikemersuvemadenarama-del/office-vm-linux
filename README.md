@@ -35,7 +35,7 @@ sudo apt install -y qemu-system-x86 qemu-utils virt-manager freerdp2-x11 spice-c
 ### 2. Clone and Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/office-vm-linux.git
+git clone https://github.com/seydikemersuvemadenarama-del/office-vm-linux.git
 cd office-vm-linux
 ./install.sh
 ```
@@ -222,35 +222,3 @@ If you encounter issues:
 1. Check the Troubleshooting section
 2. Review the logs in `~/.local/share/windows-vm/config/`
 3. Open an issue on GitHub
-
-## 🔐 Licensing & Legal
-
-### Windows Server
-- Windows Server 2016+ is required for RemoteApp functionality
-- Evaluation versions are available for testing (180 days)
-- Production use requires proper Windows Server licensing
-
-### Microsoft Office
-- **Office 2016/2019/2021**: Requires valid retail or volume license
-- **Microsoft 365**: Requires official Microsoft 365 subscription
-  - This project does NOT provide Microsoft 365 licenses
-  - You must have your own active subscription
-  - Provides native experience and cloud features when properly licensed
-
-### Compliance
-- This project enables running Office on Linux through virtualization
-- You are responsible for ensuring proper licensing compliance
-- Follow Microsoft's licensing terms and conditions
-
-## 📝 Important Requirements
-
-1. **Windows Server Edition Required**: RemoteApp only works on Windows Server 2016+
-   - Windows 10/11 Home/Pro do NOT support RemoteApp
-   - Without Server edition, apps will open in full desktop mode
-
-2. **Microsoft 365 Subscription**: For Microsoft 365 users
-   - Official subscription required for activation
-   - Provides native experience with cloud features
-   - This project does not include or provide licenses
-
-See [IMPORTANT_NOTES.md](IMPORTANT_NOTES.md) for detailed information.

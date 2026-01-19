@@ -4,7 +4,7 @@
 
 ```bash
 # Clone repository
-git clone https://github.com/YOUR_USERNAME/office-vm-linux.git
+git clone https://github.com/seydikemersuvemadenarama-del/office-vm-linux.git
 cd office-vm-linux
 
 # Run installer
