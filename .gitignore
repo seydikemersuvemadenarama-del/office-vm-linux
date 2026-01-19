@@ -1,0 +1,19 @@
+# VM disk images
+*.qcow2
+*.img
+
+# Logs
+*.log
+
+# ISO files
+*.iso
+
+# Config files with passwords
+config/rdp.conf
+
+# PID files
+*.pid
+
+# System files
+.DS_Store
+Thumbs.db

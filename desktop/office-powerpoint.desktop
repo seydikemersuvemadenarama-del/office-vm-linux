@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Microsoft PowerPoint
+Comment=Windows VM üzerinde PowerPoint
+Exec=/home/ssma-base/.local/bin/windows-vm/office-powerpoint.sh %F
+Icon=libreoffice-impress
+Terminal=false
+Categories=Office;Presentation;
+MimeType=application/vnd.ms-powerpoint;application/vnd.openxmlformats-officedocument.presentationml.presentation;application/vnd.ms-powerpoint.presentation.macroEnabled.12;application/vnd.openxmlformats-officedocument.presentationml.template;

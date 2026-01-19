@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Microsoft Excel
+Comment=Windows VM üzerinde Excel
+Exec=/home/ssma-base/.local/bin/windows-vm/office-excel.sh %F
+Icon=libreoffice-calc
+Terminal=false
+Categories=Office;Spreadsheet;
+MimeType=application/vnd.ms-excel;application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;application/vnd.ms-excel.sheet.macroEnabled.12;application/vnd.openxmlformats-officedocument.spreadsheetml.template;
